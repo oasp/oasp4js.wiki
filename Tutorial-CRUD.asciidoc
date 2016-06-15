@@ -229,4 +229,5 @@ Now we need to add this buttons in the view, this is very simple
 <button-bar is-label-translatable="true" button-defs="buttonDefs"></button-bar>
 ----
 
-NOTE:We are using TABLE_MGMT in this tutorial as i18n file of the table-mgmt component.
+[NOTE]
+We are using TABLE_MGMT in this tutorial as i18n file of the table-mgmt component.
