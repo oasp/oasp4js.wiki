@@ -58,11 +58,11 @@ In table-search.controller.js, the service 'tables' is included as an argument. 
  
 == Displaying data and using pagination
 
-At this point we have a services that give us the data that we are going to show to the user and process. So in this part of the tutorial we are going to see how show the data in the view. 
+At this point we have a services that give us the data that we are going to show to the user and process them. So in this part of the tutorial we are going to see how to show the data on the view.
 
-Let's go to create a table grid with the data, for example a simple search view. For this, we need to create a +table-search.controller.js+ file for the controller and a +table-search.tpl.html+ file for the template. 
+Let’s go to create a table grid with the data, for example a simple search view. For this, we need to create a table-search.controller.js file for the controller and a table-search.tpl.html file for the template.
 
-Controller: +table-search.controller.js+
+Controller: table-search.controller.js
 
 First of all we are going to prepare the data we are going to show in the view.
 
@@ -99,9 +99,9 @@ angular.module('app.table-mgmt')
 }
 ----
 
-As you can see we have a lot of arguments in the controller tables that have the services, paginatedTableList that help as with the pagination of the data and globalSpinner to show the spinner while the view wait for the service result.
+As you can see, we have a lot of arguments in the controller: tables that have the services, paginatedTableList that help us with the pagination of the data and globalSpinner to show the spinner while the view is waiting for the service result.
 
-With all this variables and methods we can create a view to show the result of our REST service and update the data.
+With all this variables and methods, we can create a view to show the result of our REST service and update the data.
 
 Template: +table-search.tpl.html+
 
@@ -143,13 +143,13 @@ getPaginatedTables: function (pagenumber, pagesize) {
 }
 ----
 
-As you can see we use the variables maxSize, totalItems, numPerPage and currentPage to add the pagination functionality to our view.
+As you can see, we use the variables maxSize, totalItems, numPerPage and currentPage to add the pagination functionality to our view.
 
 == Creating, reading and updating data
 
 Let's go to add some functionality to our application, for example we can add some buttons to edit the table, or change the state to reserve, occupy or free and cancel the reservation.
 
-To do this we are going to help us with the component +button-bar+. So, we need just to define a variable with the button in the controller.
+To do this, we are going to help us with the component +button-bar+. So, we need to define a variable with the buttons in the controller.
   
 [source,java]
 ----
@@ -220,7 +220,7 @@ $scope.buttonDefs = [
 (...)
 ----
 
-As you can see, the button has tree attributes, label that the button will display, onClick that is the method we call with the event onClick and isActive to determine when the button need to be active or disable. 
+As you can see, the button has three attributes, label that the button will display, onClick that is the method we call with the event onClick and isActive to determine when the button need to be active or disable. 
 
 Now we need to add this buttons in the view, this is very simple 
 
