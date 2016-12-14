@@ -226,9 +226,9 @@ The result of this changes is the next
 </project>
 ----
 
-=== Step 4: Configure the WebServiceConfig.class
+=== Step 4: Configure the BaseWebSecurityConfig.class
 
-We need to go to the class oasp4j\samples\core\src\main\java\io\oasp\gastronomy\restaurant\general\configuration\WebSecurityConfig and do the next changes. First of all add websocket and jsclient path to the unsecured resources on void configure(HttpSecurity http) method. 
+We need to go to the class oasp4j\samples\core\src\main\java\io\oasp\gastronomy\restaurant\general\service\impl\config\BaseWebSecurityConfig and do the next changes. First of all add websocket and jsclient path to the unsecured resources on void configure(HttpSecurity http) method. 
 
 [source,java]
 ----
@@ -242,23 +242,17 @@ public void configure(HttpSecurity http) throws Exception {
 }
 ----
 
-Now include the path to login rest service as ignoring resource on void configure(final WebSecurity web)
-
-[source,java]
-----
-@Override
-public void configure(final WebSecurity web) throws Exception { 
-  web.ignoring().antMatchers("/login");
-}
-----
-
 === Step 5: Change the Maven Profile
 
 In Eclipse right click on oasp4j-sample-server and then Maven > Select Maven profile > select jsclient > press OK
 
-=== Step 6: Deploy server and client
+=== Step 6: Packaging the apps
 
-Create a new Tomcat 8 and add the oasp4j-sample-server and press run. When the server is deploy we can see the client on http://localhost:8080/oasp4j-sample-server/jsclient/
+Execute 'mvn package -P jsclient' from within oasp4j/samples project 
+
+=== Step 7: Deploy server and client
+
+Create a new Tomcat 8 and add the oasp4j-sample-server and press run. When the server is deploy we can see the client on http://localhost:8080/oasp4j-sample-server/
 
 [NOTE]
 ====
