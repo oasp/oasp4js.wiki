@@ -226,9 +226,9 @@ The result of this changes is the next
 </project>
 ----
 
-=== Step 4: Configure the BaseWebSecurityConfig.class
+=== Step 4: Configure the AbstractWebSecurityConfig.class
 
-We need to go to the class oasp4j\samples\core\src\main\java\io\oasp\gastronomy\restaurant\general\service\impl\config\BaseWebSecurityConfig and do the next changes. First of all add websocket and jsclient path to the unsecured resources on void configure(HttpSecurity http) method. 
+We need to go to the class oasp4j\samples\core\src\main\java\io\oasp\gastronomy\restaurant\general\service\impl\config\AbstractWebSecurityConfig and do the next changes. First of all add websocket and jsclient path to the unsecured resources on void configure(HttpSecurity http) method. 
 
 [source,java]
 ----
