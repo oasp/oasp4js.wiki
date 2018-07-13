@@ -1,1 +1,0 @@
-Useful information is available on github for AngularJS  [check it](https://github.com/angular/angular.js)

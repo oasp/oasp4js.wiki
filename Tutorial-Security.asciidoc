@@ -1,6 +1,0 @@
-:toc:
-toc::[]
-
-== Securing the application
-
-Take advantage of the link:oasp-security[OASP Security Module] in order to secure your application without having to implement basic features yourself.
